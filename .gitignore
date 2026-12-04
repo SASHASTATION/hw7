@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+models/
+*.gguf
+.DS_Store
+hw7_submission.zip
